@@ -1,0 +1,5 @@
+,predicted_unacc,predicted_acc,predicted_good,predicted_vgood
+actual_unacc,309,54,0,0
+actual_acc,0,115,0,0
+actual_good,0,21,0,0
+actual_vgood,0,20,0,0
