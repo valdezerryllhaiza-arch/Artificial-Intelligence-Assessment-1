@@ -1,1 +1,1 @@
-# Artificial-Intelligence---Assessment-1
+# Artificial-Intelligence-Assessment-1
